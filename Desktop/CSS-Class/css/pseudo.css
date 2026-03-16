@@ -1,0 +1,149 @@
+h1 {
+    color: blue;
+    text-decoration: underline;
+}
+
+h1:hover {
+    color: brown;
+    text-decoration: none;
+}
+
+button {
+    outline: 0 ;
+    background-color: gold;
+    padding: 0.5rem 2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: blueviolet;
+    color: white;
+    scale: 1.2;
+}
+
+button:active {
+    background-color:brown ;
+    transform: translateX(12px);
+}
+
+input {
+    display: block;
+    margin: 16px 0;
+    height: 30px;
+    padding: 0 5px ;
+    font-size: 14px;
+    border: 2px solid rgba(15, 13, 13, 1);
+    outline: 0;
+    border-radius: 10px;
+}
+
+input:focus {
+    border-color: chocolate;
+}
+
+input::placeholder {
+    color: blueviolet;
+}
+
+ul li:first-child {
+    color: blueviolet;
+}
+
+ul li:last-child {
+    color: brown;
+}
+
+.box h2 {
+    color: brown;
+}
+
+.box a:nth-child(5) {
+    color: greenyellow;
+    border: 2px solid black;
+    background-color: blueviolet;
+    border-radius: 5px;
+    padding: 3px ;
+    text-decoration: none;
+    margin:10px;
+
+}
+.box a:nth-child(7) {
+    color: greenyellow;
+    border: 2px solid black;
+    background-color: blueviolet;
+    border-radius: 5px;
+    padding: 3px ;
+    text-decoration: none;
+    display: block;
+    margin: 10px;
+    
+
+}
+
+/* when styling nth child with even or odd for the lists element */
+.box p:nth-child(even) {
+    color: chartreuse;
+}
+
+.box p:nth-child(odd) {
+    color: brown;
+}
+
+/* pseudo element */
+.box2 {
+    border: 2px solid black;
+    padding: 32px 16px;
+    background-image: url(../man-on-pc.jpg);
+    position: relative;
+    background-position: center;
+    background-size: contain;
+    /* width: 100%; */
+    /* height: 100%; */
+    
+}
+
+.box2 p {
+    font-size: 20px;
+    color: white;
+    z-index: 2;
+}
+
+.box2 p::before {
+    content: "Start with";
+    font-weight: 700;
+    color: white;
+
+}
+
+.box2 p::after {
+    content: "End with";
+    font-weight: 700;
+    color: white;
+}
+
+.box2::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.1);
+    top: 0;
+    left: 0;
+}
+p.sentence::first-letter {
+    font-size: 70px;
+    font-weight: 900;
+    color: brown;
+
+}
+
+p.first-line::first-line {
+    color: brown;
+    text-decoration: underline;
+}
+
+input.text::placeholder {
+    color: brown;
+}

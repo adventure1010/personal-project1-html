@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* positioning can take top, bottom, left, right. in the case of using all the four properties at a time we called it 
+inset: this uses all the 4 at a time */
+
+/* .box1 a { 
+    position: relative;
+    top: 30px;
+}*/
+
+/* absolute positioning, need parent relative positioned to  */
+
+header {
+    background-color: chocolate;
+    padding: 1rem;
+    border-radius: 30px;
+    width: 70%;
+    margin: 0 auto;
+    position: sticky;
+    top: 0.5rem;
+    z-index: 30;
+
+}
+
+header ul {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+header li {
+    list-style: none;
+}
+.box2 {
+    border: 2px solid black;
+    height: 300px;
+    margin: 10px;
+    position: relative;
+
+}
+
+.box2 div {
+    width: 100px;
+    height: 50px;
+}
+
+.box2 div:nth-child(1) {
+    background-color: blue;
+    color: white;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+.box2 div:nth-child(2) {
+    background-color: gold;
+    color: white;
+    left: 0;
+    bottom: 0;
+    position: absolute;
+}
+.box2 div:nth-child(3) {
+    background-color: brown;
+    color: white;
+    position: absolute;
+    top: 0;
+    z-index: 2;
+}
+
+.top {
+    background-color: blue;
+    color: white;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 14px;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    right: 1rem;
+    bottom: 3%;
+    z-index: 10;
+}
+
+
+.box3 {
+    width: 100%;
+    height: auto;
+}
+
+.box3 img {
+    width: 100%;
+    position: sticky;
+    top: 1rem;
+    height: 10rem;
+    object-fit: contain;
+}
