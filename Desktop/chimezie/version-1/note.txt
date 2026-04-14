@@ -1,0 +1,16 @@
+1. Initialization - git init
+
+2. Staging:
+    (a) git add <filename>  (To stage one file)
+    (b) git add . (To stage all files) 
+
+3. Commit: git commit -m "First Commit" 
+
+4. Push: 
+    git push -u origin main
+
+
+
+
+git branch branch-name - This is used to create a branch.
+git checkout branch-name - This is used to navigate into a branch

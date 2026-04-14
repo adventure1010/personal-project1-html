@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: blue;
+    color: white;
+}
+
+header {
+    background-color: gold;
+    color: black;
+    padding: 2rem;
+}
+
+.hero {
+    background-color: gray;
+    min-height: 50vh;
+}
+
+.features {
+    background-color: red;
+    color: white;
+}
+
+.contact {
+    background-color: green;
+}
+
+footer {
+    background-color: cornflowerblue;
+    padding: 4rem 0;
+}
